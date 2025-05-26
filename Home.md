@@ -1,3 +1,6 @@
 Welcome to the Band group lab wiki!
 
-**Please note** this wiki is currently public until I can arrange the academic licensing for this organisation. 
+This is intended as a repository for tips, tricks and information useful for Band group members and visitors.
+
+**Note.** Information on this wiki is publicly viewable - please don't share anything that is private, confidential, or sensitive.
+
